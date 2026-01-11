@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameArena | Tournament Dashboard</title>
+    <link rel="stylesheet" href="gamearena.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">GameArena</h1>
+        <button id="addEventBtn">Create Event</button>
+    </header>
+
+    <div class="filters">
+        <select id="filterType">
+            <option value="All">All Games</option>
+            <option value="FPS">FPS</option>
+            <option value="MOBA">MOBA</option>
+        </select>
+    </div>
+
+    <main id="eventContainer" class="game-grid">
+        </main>
+
+    <div id="modalBox" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Add Player Stats</h2>
+            <form id="gameForm">
+                <input type="text" id="playerName" placeholder="Player Name" required>
+                <input type="number" id="playerScore" placeholder="Score" required>
+                <select id="gameCategory">
+                    <option value="FPS">FPS</option>
+                    <option value="MOBA">MOBA</option>
+                </select>
+                <div class="form-buttons">
+                    <button type="submit" class="save-btn">Save Stats</button>
+                    <button type="button" id="cancelBtn" class="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="gamearena.js"></script>
+</body>
+</html>
